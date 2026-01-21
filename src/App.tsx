@@ -20,7 +20,7 @@ function App() {
         <div className="App">
             <header>
                 <h1>
-                    You should find all issues in the project it hase more then <strong>30</strong>{' '}
+                    You should find all issues in the project it has more than <strong>30</strong>{' '}
                     issues
                 </h1>
                 <div className="header--controls">
