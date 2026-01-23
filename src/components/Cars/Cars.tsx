@@ -72,7 +72,7 @@ export const Cars: FC = () => {
             <h2>Part 3</h2>
             <h4>Cars list</h4>
             <blockquote>
-                Working with data from different sources is a common task for a developers. Here we
+                Working with data from different sources is a common task for developers. Here we
                 have 3 sources of data and we need to combine them to get the final result. Please
                 fix the code to get the correct result.
             </blockquote>

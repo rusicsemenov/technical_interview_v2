@@ -31,7 +31,7 @@ export const Users: FC = () => {
     const [users, setUsers] = useState(initialData);
     const [time, setTime] = useState(new Date().toLocaleString('ru'));
 
-    // function to ad a new user to the list
+    // function to add a new user to the list
     const addUser = () => {
         const generateNewUser = () => ({
             id: Date.now(),
@@ -55,7 +55,7 @@ export const Users: FC = () => {
         job: el.job,
         company: el.company,
         fullName: el.name + ' ' + el.surname,
-        fullNameLenght: (el.name + ' ' + el.surname).length,
+        fullNameLength: (el.name + ' ' + el.surname).length,
     });
 
     useEffect(() => {
@@ -69,16 +69,16 @@ export const Users: FC = () => {
             <h2>Part 2</h2>
             <h4>User list</h4>
             <blockquote>
-                Here we will work with a list of users. Look in the we have n issues here. You need
-                to find and fix them all.
+                Here we will work with a list of users. Look carefully—we have several issues here.
+                You need to find and fix them all.
             </blockquote>
             <div>Total: {users.length}</div>
             <button onClick={addUser}>Add user</button>
-            <button onClick={resetUser}>Rest user</button>
+            <button onClick={resetUser}>Reset user</button>
             <br />
             <div className="cards">
                 {users.map(prepare).map((user) => {
-                    const backgroundColor = `hsl(${user.fullNameLenght * 40}, 80%, 50%)`;
+                    const backgroundColor = `hsl(${user.fullNameLength * 40}, 80%, 50%)`;
 
                     return (
                         <div
@@ -90,10 +90,10 @@ export const Users: FC = () => {
                                 } as React.CSSProperties
                             }
                         >
-                            <span className="nameLength">{user.fullNameLenght}</span>
+                            <span className="nameLength">{user.fullNameLength}</span>
                             <h1 className="name">{user.fullName}</h1>
                             <div className="job">{user.company}</div>
-                            {/* Job should be allways on the bottom of the card */}
+                            {/* Job should always be on the bottom of the card */}
                             <h4 className="job">{user.job}</h4>
                         </div>
                     );
