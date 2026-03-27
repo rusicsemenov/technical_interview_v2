@@ -29,7 +29,7 @@ const initialData: User[] = [
 
 export const Users: FC = () => {
     const [users, setUsers] = useState(initialData);
-    const [time, setTime] = useState(new Date().toLocaleString('ru'));
+    const [time, setTime] = useState(new Date().toLocaleString('ua'));
 
     // function to add a new user to the list
     const addUser = () => {
@@ -59,7 +59,7 @@ export const Users: FC = () => {
     });
 
     useEffect(() => {
-        const timer = setInterval(() => setTime(new Date().toLocaleString('ru')), 1000);
+        const timer = setInterval(() => setTime(new Date().toLocaleString('ua')), 1000);
 
         return () => clearInterval(timer);
     });
